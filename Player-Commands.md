@@ -16,4 +16,4 @@ The `/ustats` command is the main command of the plugin, with `/ustats` you can 
 
 
 # Home Page
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki)
+[Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki)
