@@ -12,7 +12,7 @@ Thank you for looking at UStats Please feel free to browse this wiki and learn m
 [Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/Permissions)
 
 ### Placeholders
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Placeholders)
+[Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/Placeholders)
 
 ### Config.yml
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Config.yml)
