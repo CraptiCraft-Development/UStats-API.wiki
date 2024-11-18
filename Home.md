@@ -24,7 +24,7 @@ Thank you for looking at UStats Please feel free to browse this wiki and learn m
 [Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/GUI.yml)
 
 ### commands.yml
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Clangui.yml)
+[Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/Commands.yml)
 
 ### dataTypes.yml
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Clangui.yml)
