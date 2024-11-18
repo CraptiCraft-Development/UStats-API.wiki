@@ -9,7 +9,7 @@ Thank you for looking at UStats Please feel free to browse this wiki and learn m
 [Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/Console-Commands)
 
 ### Permissions
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Permissions)
+[Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/Permissions)
 
 ### Placeholders
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Placeholders)
