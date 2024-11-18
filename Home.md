@@ -30,7 +30,7 @@ Thank you for looking at UStats Please feel free to browse this wiki and learn m
 [Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/DataTypes.yml)
 
 ### API
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/API)
+_COMING SOON_
 
 ### Credits/Legal
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Credits-&-Legal)
