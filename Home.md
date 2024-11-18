@@ -5,8 +5,8 @@ Thank you for looking at UStats Please feel free to browse this wiki and learn m
 ### Player Commands
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Player-Commands)
 
-### Admin/Console Commands
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Admin-&-Console-Commands)
+### Console Commands
+[Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/Console-Commands)
 
 ### Permissions
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Permissions)
