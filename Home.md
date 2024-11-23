@@ -3,7 +3,7 @@ Welcome to the UStats wiki!
 Thank you for looking at UStats Please feel free to browse this wiki and learn more about how to use UStats and its API.
 
 ### Player Commands
-[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Player-Commands)
+[Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/Player-Commands)
 
 ### Console Commands
 [Click Here](https://github.com/CraptiCraft-Development/UStats-API/wiki/Console-Commands)
