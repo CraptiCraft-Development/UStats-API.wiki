@@ -1,6 +1,6 @@
 # **API Implementation**
 
-Current API Version: [![](https://jitpack.io/v/CraptiCraft-Development/ClansLite-API.svg)](https://jitpack.io/#CraptiCraft-Development/ClansLite-API)
+Current API Version: [![](https://jitpack.io/v/CraptiCraft-Development/UStats-API.svg)](https://jitpack.io/#CraptiCraft-Development/UStats-API)
 
 # **Adding UStatsAPI To Your Project**
 To start, you're going to want to add UStatsAPI as a dependency or soft dependancy to your project. While you could download the jar file and add it as a classpath dependency, we highly recommend using a build system such as [Maven](https://maven.apache.org/guides/getting-started/) or [Gradle](https://docs.gradle.org/current/userguide/getting_started.html).
@@ -20,7 +20,7 @@ To start, you're going to want to add UStatsAPI as a dependency or soft dependan
 ```
 	<dependency>
 	    <groupId>com.github.CraptiCraft-Development</groupId>
-	    <artifactId>ClansLite-API</artifactId>
+	    <artifactId>UStats-API</artifactId>
 	    <version>[CURRENT-VERSION]</version>
             <scope>provided</scope>
 	</dependency>
@@ -41,7 +41,7 @@ To start, you're going to want to add UStatsAPI as a dependency or soft dependan
 * Dependency
 ```
 	dependencies {
-	        implementation 'com.github.CraptiCraft-Development:ClansLite-API:[CURRENT-VERSION]'
+	        implementation 'com.github.CraptiCraft-Development:UStats-API:[CURRENT-VERSION]'
 	}
 ```
 
