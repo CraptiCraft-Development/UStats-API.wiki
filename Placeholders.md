@@ -17,6 +17,7 @@ To be able to use these The latest release of [PlaceholderAPI](https://www.spigo
 * `%stats_<event>_<key>%` - Returns the value of the specified key for the given event for the online player.
 * `%stats_<category>_amount%` - Returns the total amount of the specified category for the online player.
 
+_**Please note: Be sure to remove the `<>` characters when adding the variables into the above placeholders**_
 
 **NO PAPI ECLOUD DOWNLOAD IS REQUIRED! ALL PLACEHOLDERS ARE INTERNAL TO USTATS**
 
