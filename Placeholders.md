@@ -15,6 +15,7 @@ To be able to use these The latest release of [PlaceholderAPI](https://www.spigo
 * `%uStats_topplayer_<event>_value%` - Returns the value of the specified event for the top player.
 * `%uStats_topplayer_<event>_uuid%` - Returns the UUID of the top player for the given event.
 * `%uStats_stats_<event>_<key>%` - Returns the value of the specified key for the given event for the online player.
+* `%uStats_stats_<event>_amount%` - Returns the total value of the for the given event for the online player.
 * `%uStats_stats_<category>_amount%` - Returns the total amount of the specified category for the online player.
 
 This is the link to where you can find the full list of available stat types and event types:
