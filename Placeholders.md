@@ -17,6 +17,9 @@ To be able to use these The latest release of [PlaceholderAPI](https://www.spigo
 * `%uStats_stats_<event>_<key>%` - Returns the value of the specified key for the given event for the online player.
 * `%uStats_stats_<category>_amount%` - Returns the total amount of the specified category for the online player.
 
+This is the link to where you can find the full list of available stat types and event types:
+https://github.com/CraptiCraft-Development/UStats-API/blob/0e2a766a6db6c00c1ac82962d90b2affadd169df/src/main/java/me/loving11ish/ustatsapi/enums/Enums.java
+
 _**Please note: Be sure to remove the `<>` characters when adding the variables into the above placeholders**_
 
 **NO PAPI ECLOUD DOWNLOAD IS REQUIRED! ALL PLACEHOLDERS ARE INTERNAL TO USTATS**
